@@ -1,0 +1,2 @@
+# KwzScript02
+Luffy
